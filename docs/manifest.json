@@ -1,7 +1,7 @@
 {
   "name": "Movement Tracker",
   "short_name": "Movement",
-  "start_url": "./index.html",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#0f1016",
   "theme_color": "#1a1a2e",

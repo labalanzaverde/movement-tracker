@@ -1,13 +1,7 @@
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open('movement-tracker-v1').then((cache) => {
-      return cache.addAll([
-        './index.html',
-        './styles.css',
-        './app.js',
-        './src/data/data.js',
-        './manifest.json'
-      ]);
+      return cache.addAll(['./', './index.html', './manifest.json']);
     })
   );
 });
